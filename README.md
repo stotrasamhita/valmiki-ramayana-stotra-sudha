@@ -9,7 +9,7 @@ The stotras, prayers and blessings of the Vālmīki Rāmāyaṇa, and the sargas
 
 ## Text
 
-The text is that of the Gita Press edition, copied unchanged from ValmikiRamayanam-GitaPress (but for a missing visarga in the closing line of 5.15), and the sarga and verse numbers are its own. Each verse carries its number as a comment (`%6-18-33`; `ab` or `cd` where a passage begins or ends in mid-verse). In the short passages the speaker's name (`\uvacha`) and the closing line are added; whole sargas keep the closing line of the edition. A misreading found here should be corrected there too.
+The text is that of the Gita Press edition, copied unchanged from ValmikiRamayanam-GitaPress, and the sarga and verse numbers are its own. Each verse carries its number as a comment (`%6-18-33`; `ab` or `cd` where a passage begins or ends in mid-verse). In the short passages the speaker's name (`\uvacha`) and the closing line are added; whole sargas keep the closing line of the edition. A misreading found here should be corrected there, and then copied here: with that repository beside this one, `python3 check_source.py` shows every verse that differs, and `--write` copies it again.
 
 A sarga that is both a stotra and a pārāyaṇa passage in its own right is printed once, in the kāṇḍa where it belongs, and the table gives its page: 1.36–44, 2.25, 6.128.
 
