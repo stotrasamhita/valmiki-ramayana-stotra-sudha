@@ -27,6 +27,8 @@ It needs XeLaTeX and the fonts Sanskrit 2003, Noto Sans and Candara. `shloka.sty
 
 [स्तोत्रमहोदधिः](https://github.com/stotrasamhita/stotra-sangrahah) has only a selection. `shared.tsv` lists the stotras kept in both places as the same text, and `python3 check_shared.py`, with the two repositories side by side, shows any that differ. **Correct a shared stotra in both.**
 
+Five more are there only as extracts, so they are not in `shared.tsv`: देवकृत-विष्णुस्तुतिः (1.15.33–34), जटायुमोक्षः (3.68.29–30), ताराकृत-रामस्तुतिः (4.24.31–32), जाम्बवत्कृत-हनुमत्प्रशंसा (4.66.2–7, 35–37) and देवकृत-शिवस्तुतिः (7.6.1–2, 8).
+
 सङ्क्षेपरामायणम्, आदित्यहृदयम् and ब्रह्मकृत-रामस्तवः are in both, but not as copies: there they follow the recited text, here the Gita Press edition.
 
 ## Contents
